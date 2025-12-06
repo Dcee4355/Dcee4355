@@ -1,4 +1,4 @@
-# Ink & Attitude - T-Shirt Printing Business Website
+# DCEE: Design Custom Editions Enterprises
 
 A modern, professional website for a t-shirt printing business targeting businesses, groups, schools, and universities. Features a metal/rock aesthetic with a sleek dark theme.
 
@@ -149,3 +149,4 @@ The design incorporates metal/rock styling through:
 ---
 
 **Ready to showcase your t-shirt printing excellence!** ⚡
+
